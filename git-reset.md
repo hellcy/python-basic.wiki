@@ -38,7 +38,6 @@ $ git log --oneline
 $ git reset --hard HEAD^  
 
 $ git reset --hard c6762a1
------------------------
 
 $ git log --oneline
 
