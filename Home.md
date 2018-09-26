@@ -1,4 +1,5 @@
-https://morvanzhou.github.io/static/results/git/2-1-1.png
+![](https://morvanzhou.github.io/static/results/git/2-1-1.png)
+
 set up personal name and email
 
 $ git config --global user.name "hellcy" $ git config --global user.email "chengyuan82281681@hotmail.com"
