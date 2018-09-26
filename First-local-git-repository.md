@@ -43,3 +43,5 @@ $ git add .
 我们已经添加好了 1.py 文件, 最后一步就是提交这次的改变, 并在 -m 自定义这次改变的信息:
 
 $ git commit -m "create 1.py"
+
+# [Back to Home](https://github.com/hellcy/python-basic/wiki)
