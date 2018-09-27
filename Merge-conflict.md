@@ -22,17 +22,21 @@ dev 中的 1.py 加上 // edited in dev.
 `* 904e1ba change 2`
 `* c6762a1 change 1`
 `* 13be9a7 create 1.py`
+
 当我们想要 merge dev 到 master 的时候:
 
 $ git branch
+
 `  dev`
 `* master`
+
 $ git merge dev
 
 `# 输出`
 `Auto-merging 1.py`
 `CONFLICT (content): Merge conflict in 1.py`
 `Automatic merge failed; fix conflicts and then commit the result.`
+
 git 发现的我们的 1.py 在 master 和 dev 上的版本是不同的, 所以提示 merge 有冲突. 具体的冲突, git 已经帮我们标记出来, 我们打开 1.py 就能看到:
 
 `a = 1`
@@ -42,6 +46,7 @@ git 发现的我们的 1.py 在 master 和 dev 上的版本是不同的, 所以�
 `=======`
 `# edited in dev`
 `>>>>>>> dev`
+
 所以我们只要在 1.py 中手动合并一下两者的不同就 OK 啦. 我们将当前 HEAD (也就是master) 中的描述 和 dev 中的描述合并一下.
 
 `a = 1`
@@ -65,6 +70,7 @@ $ git log --oneline --graph
 `* 904e1ba change 2`
 `* c6762a1 change 1`
 `* 13be9a7 create 1.py`
+
 回到这张图, 他也诠释了两个分支都有更改的时候的样子, 在这种情况下 merge, 我们就要使用上述的流程.
 ![](https://morvanzhou.github.io/static/results/git/4-2-1.png)
 
