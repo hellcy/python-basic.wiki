@@ -10,13 +10,15 @@ dev 中的 1.py 加上 // edited in dev.
 在下面可以看出在 master 和 dev 中不同的 commit:
 
 `# 这是 master 的 log`
+
 `* 3d7796e change 4 in master # 这一条 commit 和 dev 的不一样`
 `* 47f167e back to change 1 and add comment for 1.py`
 `* 904e1ba change 2`
 `* c6762a1 change 1`
 `* 13be9a7 create 1.py`
-`-----------------------------`
+
 `# 这是 dev 的 log`
+
 `* f7d2e3a change 3 in dev   # 这一条 commit 和 master 的不一样`
 `* 47f167e back to change 1 and add comment for 1.py`
 `* 904e1ba change 2`
@@ -33,6 +35,7 @@ $ git branch
 $ git merge dev
 
 `# 输出`
+
 `Auto-merging 1.py`
 `CONFLICT (content): Merge conflict in 1.py`
 `Automatic merge failed; fix conflicts and then commit the result.`
@@ -61,6 +64,7 @@ $ git commit -am "solve conflict"
 $ git log --oneline --graph
 
 `# 输出`
+
 `*   7810065 solve conflict`
 `|\  `
 `| * f7d2e3a change 3 in dev`
